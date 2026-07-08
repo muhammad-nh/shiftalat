@@ -20,11 +20,12 @@ st.set_page_config(
 # Kustomisasi Tema Dashboard via CSS
 st.markdown("""
     <style>
+    <style>
     .main { background-color: #f8f9fa; }
     .stTabs [data-baseweb="tab"] { font-size: 16px; font-weight: bold; }
     div[data-testid="stMetricValue"] { font-size: 28px; color: #1F497D; }
     </style>
-    """, unsafe_index=True)
+    """, unsafe_allow_html=True) # <--- Diubah menjadi unsafe_allow_html=True
 
 st.title("📺 Broadcast IT Equipment Mapping Web App")
 st.caption("MNC Media Broadcast IT Logistics & Scheduling Automation System")
